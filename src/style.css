@@ -1,0 +1,33 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Roboto, sans-serif;
+  background: linear-gradient(135deg, #58cc02, #89e219);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+.app {
+  max-width: 420px;
+  width: 100%;
+  padding: 20px;
+  text-align: center;
+}
+
+button {
+  background: #fff;
+  color: #58cc02;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.confetti {
+  font-size: 28px;
+  margin-top: 20px;
+}
